@@ -1,0 +1,25 @@
+{
+  "snapshots": {
+    "publication_day": {
+      "commit": "274b76d517338f044f9ba90210c561f59677db2a",
+      "commit_time": "2026-02-11T00:29:08Z",
+      "generated_at": "2026-02-11T00:24:50.419341+00:00"
+    }
+  },
+  "publication_day_2026": {
+    "combined": 52426,
+    "n_models": 13,
+    "min": 46363,
+    "min_model": "CatBoost",
+    "max": 67322,
+    "max_model": "LinearRegression"
+  },
+  "publication_day_2027": {
+    "combined": 55924,
+    "n_models": 13,
+    "min": 44941,
+    "min_model": "Theta",
+    "max": 89035,
+    "max_model": "LinearRegression"
+  }
+}

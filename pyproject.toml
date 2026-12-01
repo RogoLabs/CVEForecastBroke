@@ -1,0 +1,18 @@
+[project]
+name = "cve-forecast-paper"
+version = "0.1.0"
+description = "Analysis code for 'The Year the CVE Forecast Broke'"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy",
+    "pandas>=2.3.3,<3",
+    "pyarrow",
+    "scipy",
+    "statsmodels",
+    "statsforecast",
+    "matplotlib",
+    "ruptures",
+]
+
+[tool.setuptools]
+py-modules = []

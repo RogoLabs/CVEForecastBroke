@@ -1,0 +1,163 @@
+{
+  "as_of": "2026-11-30",
+  "horizon_months": 11,
+  "methods": {
+    "naive: seasonal": {
+      "point_2026": 48179.0,
+      "pools": {
+        "from 2018": {
+          "n_errors": 87,
+          "mult_lo": 0.9107542432381197,
+          "mult_hi": 1.391058117529729,
+          "max_ratio_in_pool": 1.4419641198974855,
+          "interval": [
+            44263.16393055898,
+            65337.457022851915
+          ],
+          "count_passed_upper_on": "2026-09-15",
+          "covers_ytd": false,
+          "covers_projection_low": false,
+          "covers_projection_high": false,
+          "around_first_median": [
+            54507.32765850135,
+            80984.07872882631
+          ],
+          "first_centre_covers_projection_high": false,
+          "prospective_coverage": 0.7358490566037735,
+          "prospective_n": 53
+        },
+        "from 2011": {
+          "n_errors": 171,
+          "mult_lo": 0.8313408712265673,
+          "mult_hi": 1.6779676074748548,
+          "max_ratio_in_pool": 2.342605390463027,
+          "interval": [
+            40778.74340680809,
+            77926.18471317421
+          ],
+          "count_passed_upper_on": "2026-10-13",
+          "covers_ytd": false,
+          "covers_projection_low": false,
+          "covers_projection_high": false,
+          "around_first_median": [
+            50129.66552636452,
+            96799.96436205137
+          ],
+          "first_centre_covers_projection_high": false,
+          "prospective_coverage": 1.0,
+          "prospective_n": 74
+        }
+      },
+      "min_centre_long_pool": [
+        74197.471567114,
+        75073.07644976585
+      ]
+    },
+    "log-linear trend, 24 months, damped 0.9": {
+      "point_2026": 53078.75699088424,
+      "pools": {
+        "from 2018": {
+          "n_errors": 87,
+          "mult_lo": 0.668218958535232,
+          "mult_hi": 1.2949052218294266,
+          "max_ratio_in_pool": 1.3360418941460332,
+          "interval": [
+            36895.55375717477,
+            67463.27733140098
+          ],
+          "count_passed_upper_on": "2026-09-17",
+          "covers_ytd": false,
+          "covers_projection_low": false,
+          "covers_projection_high": false,
+          "around_first_median": [
+            41137.57008925467,
+            75683.65035334714
+          ],
+          "first_centre_covers_projection_high": false,
+          "prospective_coverage": 0.9811320754716981,
+          "prospective_n": 53
+        },
+        "from 2011": {
+          "n_errors": 171,
+          "mult_lo": 0.6749585925323222,
+          "mult_hi": 1.7448665859616843,
+          "max_ratio_in_pool": 2.401461703110955,
+          "interval": [
+            37224.29124685833,
+            89410.93344496691
+          ],
+          "count_passed_upper_on": "2026-10-30",
+          "covers_ytd": false,
+          "covers_projection_low": false,
+          "covers_projection_high": false,
+          "around_first_median": [
+            41509.09241334426,
+            100487.77055113784
+          ],
+          "first_centre_covers_projection_high": false,
+          "prospective_coverage": 1.0,
+          "prospective_n": 74
+        }
+      },
+      "min_centre_long_pool": [
+        71352.70676155167,
+        72194.74055476965
+      ]
+    },
+    "log-linear trend + month effects, 48 months": {
+      "point_2026": 59732.18977298834,
+      "pools": {
+        "from 2018": {
+          "n_errors": 87,
+          "mult_lo": 0.68686579578443,
+          "mult_hi": 1.2031070827630754,
+          "max_ratio_in_pool": 1.2330824161733147,
+          "interval": [
+            42375.10140890561,
+            70990.45391478366
+          ],
+          "count_passed_upper_on": "2026-09-26",
+          "covers_ytd": false,
+          "covers_projection_low": false,
+          "covers_projection_high": false,
+          "around_first_median": [
+            42165.4769926167,
+            70623.27793731453
+          ],
+          "first_centre_covers_projection_high": false,
+          "prospective_coverage": 0.7169811320754716,
+          "prospective_n": 53
+        },
+        "from 2011": {
+          "n_errors": 171,
+          "mult_lo": 0.7054066858025845,
+          "mult_hi": 1.6646185473935249,
+          "max_ratio_in_pool": 2.1083927938843035,
+          "interval": [
+            43402.82646117202,
+            96572.12198165928
+          ],
+          "count_passed_upper_on": "2026-11-12",
+          "covers_ytd": false,
+          "covers_projection_low": false,
+          "covers_projection_high": false,
+          "around_first_median": [
+            43187.54355486747,
+            96064.09742506806
+          ],
+          "first_centre_covers_projection_high": false,
+          "prospective_coverage": 0.8783783783783784,
+          "prospective_n": 74
+        }
+      },
+      "min_centre_long_pool": [
+        74792.48266282903,
+        75675.10927559696
+      ]
+    }
+  },
+  "first_interval_ratio": [
+    0.5050229693573628,
+    1.9801268783549566
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "nvd_last_published": "2026-11-23T15:17:55.343",
+ "status_by_pub_year": {
+  "2022": {
+   "Modified": 24740,
+   "Rejected": 1358,
+   "Analyzed": 330,
+   "Undergoing Analysis": 3
+  },
+  "2023": {
+   "Modified": 28238,
+   "Rejected": 2133,
+   "Analyzed": 577,
+   "Undergoing Analysis": 1
+  },
+  "2024": {
+   "Analyzed": 17653,
+   "Modified": 14528,
+   "Deferred": 7762,
+   "Rejected": 751,
+   "Undergoing Analysis": 10
+  },
+  "2025": {
+   "Analyzed": 23525,
+   "Deferred": 17953,
+   "Modified": 6654,
+   "Rejected": 1822,
+   "Undergoing Analysis": 17,
+   "Awaiting Analysis": 1
+  },
+  "2026": {
+   "Deferred": 38853,
+   "Analyzed": 37600,
+   "Awaiting Analysis": 12080,
+   "Received": 7214,
+   "Modified": 6004,
+   "Rejected": 2800,
+   "Undergoing Analysis": 850
+  }
+ },
+ "nvd_cvss": {
+  "2022": {
+   "n": 25073,
+   "with_nvd_cvss": 24359,
+   "pct": 97.2,
+   "with_cpe": 25073,
+   "cpe_pct": 100.0
+  },
+  "2023": {
+   "n": 28816,
+   "with_nvd_cvss": 26774,
+   "pct": 92.9,
+   "with_cpe": 28816,
+   "cpe_pct": 100.0
+  },
+  "2024": {
+   "n": 39953,
+   "with_nvd_cvss": 23289,
+   "pct": 58.3,
+   "with_cpe": 32191,
+   "cpe_pct": 80.6
+  },
+  "2025": {
+   "n": 48150,
+   "with_nvd_cvss": 16763,
+   "pct": 34.8,
+   "with_cpe": 30196,
+   "cpe_pct": 62.7
+  },
+  "2026": {
+   "n": 102601,
+   "with_nvd_cvss": 14785,
+   "pct": 14.4,
+   "with_cpe": 43823,
+   "cpe_pct": 42.7
+  }
+ }
+}

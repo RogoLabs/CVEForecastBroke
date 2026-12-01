@@ -1,0 +1,41 @@
+{
+  "publication_day": {
+    "commit": "274b76d517338f044f9ba90210c561f59677db2a",
+    "commit_time": "2026-02-11T00:29:08Z",
+    "generated_at": "2026-02-11T00:24:50.419341+00:00",
+    "yearly_forecast_totals": {
+      "2026": {
+        "Prophet": 54524,
+        "ExponentialSmoothing": 52479,
+        "TBATS": 55145,
+        "XGBoost": 49562,
+        "LightGBM": 49261,
+        "CatBoost": 46363,
+        "RandomForest": 51273,
+        "LinearRegression": 67322,
+        "AutoARIMA": 53367,
+        "Theta": 48886,
+        "FourTheta": 50028,
+        "KalmanFilter": 56766,
+        "Croston": 46561,
+        "all_models": 52426
+      },
+      "2027": {
+        "Prophet": 62280,
+        "ExponentialSmoothing": 52544,
+        "TBATS": 63497,
+        "XGBoost": 50070,
+        "LightGBM": 48992,
+        "CatBoost": 45883,
+        "RandomForest": 52248,
+        "LinearRegression": 89035,
+        "AutoARIMA": 57591,
+        "Theta": 44941,
+        "FourTheta": 46187,
+        "KalmanFilter": 67660,
+        "Croston": 46087,
+        "all_models": 55924
+      }
+    }
+  }
+}

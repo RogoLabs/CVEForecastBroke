@@ -1,0 +1,142 @@
+{
+  "as_of": "2026-11-30",
+  "kev": {
+    "catalog_version": "2026.11.30",
+    "entries": 1810,
+    "added_ytd": {
+      "2022": 546,
+      "2023": 176,
+      "2024": 170,
+      "2025": 225,
+      "2026": 326
+    },
+    "added_full_year": {
+      "2022": 555,
+      "2023": 187,
+      "2024": 186,
+      "2025": 245,
+      "2026": 326
+    },
+    "added_ytd_growth": 0.4488888888888889,
+    "published_ytd_growth": 1.5103734439834025,
+    "current_year_cves_on_kev": 243,
+    "current_year_one_in": 440.679012345679,
+    "prev_year_cves_on_kev": 200,
+    "prev_year_one_in": 240.75
+  },
+  "enrichment": {
+    "2022": {
+      "n": 24999,
+      "cisa_adp": 0.4260970438817553,
+      "cna_cvss": 0.4275771030841234,
+      "cna_cwe": 0.4171366854674187,
+      "no_cna_cvss": 14310
+    },
+    "2023": {
+      "n": 28847,
+      "cisa_adp": 0.8383887405969425,
+      "cna_cvss": 0.6006170485665754,
+      "cna_cwe": 0.5712205775297258,
+      "no_cna_cvss": 11521
+    },
+    "2024": {
+      "n": 39924,
+      "cisa_adp": 0.9968690511972749,
+      "cna_cvss": 0.7000801522893497,
+      "cna_cwe": 0.641894599739505,
+      "no_cna_cvss": 11974
+    },
+    "2025": {
+      "n": 48150,
+      "cisa_adp": 0.9394184839044653,
+      "cna_cvss": 0.7599584631360332,
+      "cna_cwe": 0.7220353063343717,
+      "no_cna_cvss": 11558
+    },
+    "2026": {
+      "n": 107085,
+      "cisa_adp": 0.9201568847177476,
+      "cna_cvss": 0.7877854041182238,
+      "cna_cwe": 0.7538684222813653,
+      "no_cna_cvss": 22725
+    }
+  },
+  "nvd": {
+    "nvd_last_published": "2026-11-23T15:17:55.343",
+    "status_by_pub_year": {
+      "2022": {
+        "Modified": 24740,
+        "Rejected": 1358,
+        "Analyzed": 330,
+        "Undergoing Analysis": 3
+      },
+      "2023": {
+        "Modified": 28238,
+        "Rejected": 2133,
+        "Analyzed": 577,
+        "Undergoing Analysis": 1
+      },
+      "2024": {
+        "Analyzed": 17653,
+        "Modified": 14528,
+        "Deferred": 7762,
+        "Rejected": 751,
+        "Undergoing Analysis": 10
+      },
+      "2025": {
+        "Analyzed": 23525,
+        "Deferred": 17953,
+        "Modified": 6654,
+        "Rejected": 1822,
+        "Undergoing Analysis": 17,
+        "Awaiting Analysis": 1
+      },
+      "2026": {
+        "Deferred": 38853,
+        "Analyzed": 37600,
+        "Awaiting Analysis": 12080,
+        "Received": 7214,
+        "Modified": 6004,
+        "Rejected": 2800,
+        "Undergoing Analysis": 850
+      }
+    },
+    "nvd_cvss": {
+      "2022": {
+        "n": 25073,
+        "with_nvd_cvss": 24359,
+        "pct": 97.2,
+        "with_cpe": 25073,
+        "cpe_pct": 100.0
+      },
+      "2023": {
+        "n": 28816,
+        "with_nvd_cvss": 26774,
+        "pct": 92.9,
+        "with_cpe": 28816,
+        "cpe_pct": 100.0
+      },
+      "2024": {
+        "n": 39953,
+        "with_nvd_cvss": 23289,
+        "pct": 58.3,
+        "with_cpe": 32191,
+        "cpe_pct": 80.6
+      },
+      "2025": {
+        "n": 48150,
+        "with_nvd_cvss": 16763,
+        "pct": 34.8,
+        "with_cpe": 30196,
+        "cpe_pct": 62.7
+      },
+      "2026": {
+        "n": 102601,
+        "with_nvd_cvss": 14785,
+        "pct": 14.4,
+        "with_cpe": 43823,
+        "cpe_pct": 42.7
+      }
+    }
+  }
+}
